@@ -20,7 +20,7 @@ A prompt-based AI prototype designed to help university students understand diff
 
 Tools: Google AI Studio, Gemini, Prompt Engineering.
 
-View Project
+[View Project](./AI-Study-Assistant/)
 
 2. AI Research Assistant
 
@@ -28,7 +28,7 @@ A prompt-based AI prototype designed to support research activities through topi
 
 Tools: Google AI Studio, Gemini, Prompt Engineering.
 
-View Project
+[View Project](./AI-Research-Assistant/)
 
 3. AI Customer Support Assistant
 
@@ -36,7 +36,7 @@ A prompt-based AI prototype designed to support customer enquiries, product reco
 
 Tools: Google AI Studio, Gemini, Prompt Engineering.
 
-View Project
+[View Project](./AI-Customer-Support-Assistant/)
 
 Skills Developing
 
